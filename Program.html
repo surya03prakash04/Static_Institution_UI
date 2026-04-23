@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;500;600;700;800&amp;family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#131b2e",
+                    "on-secondary-fixed-variant": "#3a485b",
+                    "tertiary-fixed": "#ffe081",
+                    "surface": "#f7f9fb",
+                    "tertiary": "#725c00",
+                    "secondary-container": "#d5e3fc",
+                    "inverse-primary": "#bec6e0",
+                    "outline": "#76777d",
+                    "on-surface": "#191c1e",
+                    "primary-fixed": "#dae2fd",
+                    "on-primary": "#ffffff",
+                    "primary": "#000000",
+                    "surface-container-highest": "#e0e3e5",
+                    "secondary": "#515f74",
+                    "secondary-fixed-dim": "#b9c7df",
+                    "on-primary-container": "#7c839b",
+                    "outline-variant": "#c6c6cd",
+                    "tertiary-fixed-dim": "#e8c344",
+                    "surface-variant": "#e0e3e5",
+                    "primary-fixed-dim": "#bec6e0",
+                    "surface-container-low": "#f2f4f6",
+                    "on-tertiary-fixed": "#231b00",
+                    "surface-bright": "#f7f9fb",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "surface-tint": "#565e74",
+                    "background": "#f7f9fb",
+                    "inverse-on-surface": "#eff1f3",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#131b2e",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#0d1c2e",
+                    "on-surface-variant": "#45464d",
+                    "on-tertiary-fixed-variant": "#564500",
+                    "tertiary-container": "#cba829",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#e6e8ea",
+                    "secondary-fixed": "#d5e3fc",
+                    "on-secondary-container": "#57657a",
+                    "on-tertiary-container": "#4e3e00",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2d3133",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "on-background": "#191c1e",
+                    "surface-container": "#eceef0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-md": "32px",
+                    "container-max": "1280px",
+                    "base": "8px",
+                    "stack-sm": "16px",
+                    "stack-lg": "64px",
+                    "margin-page": "64px"
+            },
+            "fontFamily": {
+                    "body-md": ["Public Sans"],
+                    "headline-lg": ["Newsreader"],
+                    "body-lg": ["Public Sans"],
+                    "headline-display": ["Newsreader"],
+                    "headline-md": ["Newsreader"],
+                    "label-sm": ["Public Sans"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #f7f9fb; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/95 dark:bg-slate-900/95 border-b border-slate-200 dark:border-slate-800 shadow-sm transition-all duration-200 ease-in-out">
+<div class="max-w-[1280px] mx-auto flex justify-between items-center px-8 h-20">
+<div class="text-xl font-bold uppercase tracking-widest text-slate-900 dark:text-slate-50 font-newsreader">
+                INSTITUTIONAL
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-newsreader font-medium tracking-tight">
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors" href="./Home.html">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors" href="./AboutUs.html">About Us</a>
+<a class="text-slate-950 dark:text-white border-b-2 border-slate-900 dark:border-slate-100 pb-1" href="./Program.html">Programs</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors" href="./ContactUs.html">Contact</a>
+</div>
+<div class="flex items-center space-x-6">
+<div class="hidden lg:flex items-center bg-surface-container rounded px-3 py-1.5 border border-outline-variant">
+<span class="material-symbols-outlined text-outline text-sm" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-body-md w-40" placeholder="Search resources..." type="text"/>
+</div>
+<button class="bg-primary-container text-white px-6 py-2.5 font-label-sm uppercase tracking-wider rounded transition-all hover:bg-slate-800">
+                    Inquiry
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-stack-lg">
+<!-- Hero Section -->
+<header class="max-w-[1280px] mx-auto px-8 mb-stack-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 border-b border-slate-200 pb-stack-sm">
+<div class="max-w-2xl">
+<nav aria-label="Breadcrumb" class="flex mb-4 text-slate-500 font-label-sm">
+<a class="hover:text-primary" href="#">Home</a>
+<span class="mx-2">/</span>
+<span class="text-primary">Programs &amp; Services</span>
+</nav>
+<h1 class="font-headline-display text-headline-display text-on-surface mb-4">Academic &amp; Research Framework</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-xl">
+                        Advancing global understanding through rigorous interdisciplinary study and collaborative institutional research initiatives.
+                    </p>
+</div>
+<div class="flex gap-4">
+<button class="border border-outline px-6 py-2 font-label-sm rounded hover:bg-surface-variant transition-colors">Download Catalog</button>
+<button class="bg-primary text-white px-6 py-2 font-label-sm rounded hover:bg-slate-800 transition-colors">Admissions 2024</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<div class="max-w-[1280px] mx-auto px-8 space-y-stack-lg">
+<!-- Category: Research Initiatives -->
+<section>
+<div class="flex items-center gap-4 mb-stack-md">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Research Initiatives</h2>
+<div class="h-px flex-grow bg-slate-200"></div>
+<span class="font-label-sm text-tertiary uppercase">Phase I Projects</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Research Card 1 -->
+<div class="bg-surface-container-lowest border border-slate-200 p-8 flex flex-col h-full group hover:border-slate-400 transition-colors">
+<div class="mb-6 w-12 h-12 flex items-center justify-center bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="biotech">biotech</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Genomic Ethics Lab</h3>
+<p class="font-body-md text-body-md text-secondary mb-8 flex-grow">
+                            Investigating the intersection of rapid genetic advancements and global bioethical standards for the next generation of medicine.
+                        </p>
+<a class="font-label-sm text-primary flex items-center gap-2 group-hover:gap-3 transition-all" href="#">
+                            LEARN MORE <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Research Card 2 -->
+<div class="bg-surface-container-lowest border border-slate-200 p-8 flex flex-col h-full group hover:border-slate-400 transition-colors">
+<div class="mb-6 w-12 h-12 flex items-center justify-center bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Sovereignty &amp; Tech</h3>
+<p class="font-body-md text-body-md text-secondary mb-8 flex-grow">
+                            Analyzing how digital infrastructure impacts national sovereignty and international law in a hyper-connected geopolitical landscape.
+                        </p>
+<a class="font-label-sm text-primary flex items-center gap-2 group-hover:gap-3 transition-all" href="#">
+                            LEARN MORE <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Research Card 3 -->
+<div class="bg-surface-container-lowest border border-slate-200 p-8 flex flex-col h-full group hover:border-slate-400 transition-colors">
+<div class="mb-6 w-12 h-12 flex items-center justify-center bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Urban Resilience</h3>
+<p class="font-body-md text-body-md text-secondary mb-8 flex-grow">
+                            Developing architectural and civic frameworks to mitigate the effects of climate-driven migration in coastal metropolises.
+                        </p>
+<a class="font-label-sm text-primary flex items-center gap-2 group-hover:gap-3 transition-all" href="#">
+                            LEARN MORE <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Featured Program: Bento Layout -->
+<section class="bg-primary-container text-white rounded-xl overflow-hidden shadow-sm">
+<div class="grid grid-cols-1 lg:grid-cols-2">
+<div class="p-12 md:p-16 flex flex-col justify-center">
+<span class="text-tertiary-fixed font-label-sm mb-4">FLAGSHIP FELLOWSHIP</span>
+<h2 class="font-headline-display text-headline-lg md:text-headline-display mb-6">The Global Scholars Leadership Program</h2>
+<p class="font-body-lg text-slate-300 mb-8 max-w-lg">
+                            An intensive, two-year residency designed for emerging world leaders. Combining cross-disciplinary research with high-level policy mentorship.
+                        </p>
+<div class="flex gap-4">
+<button class="bg-tertiary-container text-on-tertiary-container px-8 py-3 font-label-sm rounded uppercase hover:opacity-90 transition-opacity">Apply Now</button>
+<button class="border border-slate-600 px-8 py-3 font-label-sm rounded uppercase hover:bg-slate-800 transition-colors">Program Details</button>
+</div>
+</div>
+<div class="relative min-h-[400px]">
+<img alt="Collaborative workspace" class="absolute inset-0 w-full h-full object-cover" data-alt="Modern high-ceiling library with sunlight streaming through large windows and researchers working at long wooden tables in a professional academic setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIUlEul0vMU5EolMErJwLDK44QmZfIsPHNqurBP-zx0vMWvKxfG4GRxo7htqhRHIaGEGsQci9FPBEZzoNOCHwCXtovyr9OM8X_IUKOKcThn_TVsyWLQf8c56aURWKGqudcixK9npU0eiNnkordSjNsJsOV66VMWYmQIQ6fde7guHbCakT2P4Ka9_ZqaZvtFJSO0-AnfYh4J7UL2Ms0hgjj0yP1qOVQS7vQ65EUUtT1u99-J7bOVgPHJI6mD69bjqd2A2pYPZycSQ"/>
+<div class="absolute inset-0 bg-primary-container/20"></div>
+</div>
+</div>
+</section>
+<!-- Category: Academic Services -->
+<section>
+<div class="flex items-center gap-4 mb-stack-md">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Institutional Services</h2>
+<div class="h-px flex-grow bg-slate-200"></div>
+<span class="font-label-sm text-tertiary uppercase">Support &amp; Infrastructure</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Service Card 1 -->
+<div class="flex gap-6 p-8 border border-slate-200 bg-white rounded-lg">
+<div class="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-slate-100 text-primary">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md mb-2">Data Integrity Hub</h3>
+<p class="font-body-md text-secondary mb-4">
+                                Providing secure computational resources and auditing for large-scale academic datasets and longitudinal studies.
+                            </p>
+<a class="font-label-sm text-primary underline" href="#">Technical Documentation</a>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="flex gap-6 p-8 border border-slate-200 bg-white rounded-lg">
+<div class="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-slate-100 text-primary">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md mb-2">Archival Preservation</h3>
+<p class="font-body-md text-secondary mb-4">
+                                Specialized services for the digitization and physical preservation of historical documents and institutional artifacts.
+                            </p>
+<a class="font-label-sm text-primary underline" href="#">Access Archives</a>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="flex gap-6 p-8 border border-slate-200 bg-white rounded-lg">
+<div class="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-slate-100 text-primary">
+<span class="material-symbols-outlined" data-icon="gavel">gavel</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md mb-2">Policy Consulting</h3>
+<p class="font-body-md text-secondary mb-4">
+                                Expert advisory for governmental and non-governmental bodies on complex regulatory and ethical transitions.
+                            </p>
+<a class="font-label-sm text-primary underline" href="#">Consultation Request</a>
+</div>
+</div>
+<!-- Service Card 4 -->
+<div class="flex gap-6 p-8 border border-slate-200 bg-white rounded-lg">
+<div class="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-slate-100 text-primary">
+<span class="material-symbols-outlined" data-icon="forum">forum</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md mb-2">Dissemination Media</h3>
+<p class="font-body-md text-secondary mb-4">
+                                Assistance in high-impact publishing and multimedia production for research results intended for public consumption.
+                            </p>
+<a class="font-label-sm text-primary underline" href="#">Media Kit</a>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 transition-colors duration-150">
+<div class="max-w-[1280px] mx-auto px-8 py-16 grid grid-cols-1 md:grid-cols-4 gap-12 font-newsreader text-sm leading-relaxed text-slate-900 dark:text-slate-50">
+<div class="space-y-6">
+<div class="text-lg font-bold">INSTITUTIONAL</div>
+<p class="text-slate-500 dark:text-slate-400 font-body-md">
+                    Building the foundations of academic excellence through unwavering research integrity and global collaboration.
+                </p>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-slate-900 dark:text-white">Research</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300" href="#">Active Grants</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300" href="#">Ethics Committee</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300" href="#">Publications</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-slate-900 dark:text-white">Organization</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300" href="#">Governance</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300" href="#">Accessibility</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-slate-900 dark:text-white">Compliance</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto px-8 py-8 border-t border-slate-200 dark:border-slate-800 text-center text-slate-400 dark:text-slate-500 text-xs">
+            © 2024 Institutional Research Center. All rights reserved.
+        </div>
+</footer>
+</body></html>

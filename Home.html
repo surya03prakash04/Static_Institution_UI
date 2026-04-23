@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#131b2e",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "tertiary-fixed": "#ffe081",
+                        "surface": "#f7f9fb",
+                        "tertiary": "#725c00",
+                        "secondary-container": "#d5e3fc",
+                        "inverse-primary": "#bec6e0",
+                        "outline": "#76777d",
+                        "on-surface": "#191c1e",
+                        "primary-fixed": "#dae2fd",
+                        "on-primary": "#ffffff",
+                        "primary": "#000000",
+                        "surface-container-highest": "#e0e3e5",
+                        "secondary": "#515f74",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "on-primary-container": "#7c839b",
+                        "outline-variant": "#c6c6cd",
+                        "tertiary-fixed-dim": "#e8c344",
+                        "surface-variant": "#e0e3e5",
+                        "primary-fixed-dim": "#bec6e0",
+                        "surface-container-low": "#f2f4f6",
+                        "on-tertiary-fixed": "#231b00",
+                        "surface-bright": "#f7f9fb",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#d8dadc",
+                        "surface-tint": "#565e74",
+                        "background": "#f7f9fb",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#131b2e",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "on-surface-variant": "#45464d",
+                        "on-tertiary-fixed-variant": "#564500",
+                        "tertiary-container": "#cba829",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#e6e8ea",
+                        "secondary-fixed": "#d5e3fc",
+                        "on-secondary-container": "#57657a",
+                        "on-tertiary-container": "#4e3e00",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2d3133",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "on-background": "#191c1e",
+                        "surface-container": "#eceef0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-md": "32px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "stack-sm": "16px",
+                        "stack-lg": "64px",
+                        "margin-page": "64px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Public Sans"],
+                        "headline-lg": ["Newsreader"],
+                        "body-lg": ["Public Sans"],
+                        "headline-display": ["Newsreader"],
+                        "headline-md": ["Newsreader"],
+                        "label-sm": ["Public Sans"],
+                        "newsreader": ["Newsreader"],
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<nav class="fixed top-0 w-full z-50 bg-white/95 dark:bg-slate-900/95 border-b border-slate-200 dark:border-slate-800 shadow-sm transition-all duration-200 ease-in-out">
+<div class="max-w-[1280px] mx-auto flex justify-between items-center px-8 h-20">
+<div class="flex items-center gap-12">
+<a class="text-xl font-bold uppercase tracking-widest text-slate-900 dark:text-slate-50 font-newsreader" href="#">
+                    INSTITUTIONAL
+                </a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-newsreader font-medium tracking-tight text-slate-950 dark:text-white border-b-2 border-slate-900 dark:border-slate-100 pb-1" href="./Home.html">Home</a>
+<a class="font-newsreader font-medium tracking-tight text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors" href="./AboutUs.html">About Us</a>
+<a class="font-newsreader font-medium tracking-tight text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors" href="./Program.html">Programs</a>
+<a class="font-newsreader font-medium tracking-tight text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors" href="./ContactUs.html">Contact</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-surface-container-low px-4 py-2 rounded-lg border border-outline-variant">
+<span class="material-symbols-outlined text-outline mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-body-md w-48" placeholder="Search resources..." type="text"/>
+</div>
+<button class="bg-primary-container text-on-primary font-label-sm px-6 py-2.5 uppercase tracking-wider hover:opacity-90 transition-all">
+                    Inquiry
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<section class="relative h-[870px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Grand institutional library hall" class="w-full h-full object-cover" data-alt="Stunning perspective of a modern university library with high ceilings, glass architecture, and scholars engaged in deep study in a sunlit environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWFW23Tk-LyQ47LfTU9IWt0O5hpL-eY6kl03mBZPpGY-h2j5EBhKvjXY2g2tlCT3PDpeJJ4VhIetmf2yyUQqNyzFkVDmUOv1LU2Q1blyjNrOPmJZYKEaJPhxox2aDSy-K06QGmo9HERYBoDwweQLVM4aYv7SJFbhVVEvbTrm2-FHFbzViGNeabOUQBoA1YjarjuBnKgkA3fSprOH5-dzb9MExCbSSH3_pp3VivME3KeCW08vk0QOsGRE1QJwW3uyahCoXnhxpG0A"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container/80 via-primary-container/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-[1280px] mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<span class="inline-block py-1 px-3 bg-tertiary-container/20 text-tertiary font-label-sm uppercase tracking-widest mb-6 border-l-2 border-tertiary-container">
+                        Established 1924
+                    </span>
+<h1 class="font-headline-display text-white mb-6 leading-[1.1]">
+                        Pioneering the Future of Research &amp; Education
+                    </h1>
+<p class="font-body-lg text-white/90 mb-8 leading-relaxed max-w-xl">
+                        Advancing global knowledge through rigorous inquiry, interdisciplinary collaboration, and a commitment to academic excellence for over a century.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-tertiary-container text-on-tertiary-container px-8 py-4 font-label-sm uppercase tracking-widest hover:brightness-110 transition-all">
+                            Explore Programs
+                        </button>
+<button class="border border-white text-white px-8 py-4 font-label-sm uppercase tracking-widest hover:bg-white/10 transition-all">
+                            Our Impact
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-stack-lg bg-surface-container-lowest">
+<div class="max-w-[1280px] mx-auto px-8">
+<div class="flex justify-between items-end mb-12">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-primary mb-4">Latest Insights</h2>
+<p class="font-body-md text-secondary">Discover the newest breakthroughs and thought leadership emerging from our global research centers.</p>
+</div>
+<a class="font-label-sm text-tertiary hover:underline flex items-center gap-2" href="#">
+                        View All News <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<article class="md:col-span-7 group cursor-pointer">
+<div class="relative aspect-[16/9] overflow-hidden mb-6">
+<img alt="Laboratory research" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of a scientist in a clean laboratory setting working with high-tech equipment and glowing blue light accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlOd1IIGY9INpASzIO_nEvWkyqspUk9lEwxdgdbwD76zv-XQ-HXwzTm7QyB1r8NQrrhwM_x6pgYd70yGBKcsdKdTguCv0Ihr8_rboyeN_XX1tXoTtMuOwaYM7X5I3QUA7tADedfriM65kzw3UZ3rnEeKSkINf0Z3Sq6L9683eCEzOpXNfM0tRRyi_8jlxLo0c_GOZFMEV5IoY0dsAl1Th7-by1kGgFK6GyxTF_0YjCNmlRmM7IwCzkriZGRwaUsK1bb7hwfSLzUQ"/>
+<div class="absolute top-4 left-4 bg-white/90 px-3 py-1 font-label-sm text-primary">Research</div>
+</div>
+<span class="font-label-sm text-outline mb-3 block">October 24, 2024</span>
+<h3 class="font-headline-md mb-4 group-hover:text-primary transition-colors">Breakthrough in Quantum Computing Architecture Developed by IRC Faculty</h3>
+<p class="font-body-md text-secondary line-clamp-3">The Institutional Research Center announces a significant leap in qubit stability, promising a new era of secure global communications and computational power.</p>
+</article>
+<div class="md:col-span-5 flex flex-col gap-8">
+<article class="flex gap-6 group cursor-pointer border-b border-outline-variant pb-8">
+<div class="w-32 h-32 flex-shrink-0">
+<img alt="Academic conference" class="w-full h-full object-cover" data-alt="Interior of a modern wood-paneled lecture hall with focused students and professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBr7CwxRJIFPgF3ogbAWFOSCLkQGKDyHaC8Vq6EETL4eZcftomeAqpXBI7vsJXi5RSSIygbSGUAmmpUedq5lxEq0RUyXJCK8jIugX4ekVzAk8eVIZckPvzZ6OH1Pi2l8Jy0S4mw-lUEw2goZaQO3DaM7kPx9sdL48WVvrk9wNYSfwyimrxWYUCeMa2tD-liW0atBlc-LXbReGpPslW4M0DzEXVII3IGuNWZLA1aUlqnOAidqEAID-8qjC6xCgOQ4Pl1RnqS6KiRZw"/>
+</div>
+<div>
+<span class="font-label-sm text-outline mb-1 block">Education</span>
+<h4 class="font-headline-md text-lg leading-tight group-hover:text-tertiary transition-colors">Global Partnerships Expand for 2025 Scholars Program</h4>
+</div>
+</article>
+<article class="flex gap-6 group cursor-pointer border-b border-outline-variant pb-8">
+<div class="w-32 h-32 flex-shrink-0">
+<img alt="Sustainability charts" class="w-full h-full object-cover" data-alt="Minimalist abstract representation of data analytics with clean lines and soft blue and green tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7LjUDzMzA_ohPTt4t-qY2kYQQ7h9uNSbuVqy8gdhQwbqogTuTVDthABzlW9Bdo_rKvJrGElMlI8HkCNJ0NeJqJuiWIrqR7Sg13qmQH2a5CvFS4CoUmbZ_0I6us_985g3kMYZhxV-Jz_sLWAlZCop-3FaF0HCSmdRzwreoLXhsidtzz-9_HtWCc7yyA-GidzDHKAJ8bEWP2wLR8DcQ2H3k5gcVclWiRfGHwjZS8MZYQ0TBiSgXH4HRYDW4tIeuO6HjQTsml06QgA"/>
+</div>
+<div>
+<span class="font-label-sm text-outline mb-1 block">Sustainability</span>
+<h4 class="font-headline-md text-lg leading-tight group-hover:text-tertiary transition-colors">New Economic Framework Proposed for Sustainable Urban Growth</h4>
+</div>
+</article>
+<article class="flex gap-6 group cursor-pointer">
+<div class="w-32 h-32 flex-shrink-0">
+<img alt="Person writing" class="w-full h-full object-cover" data-alt="Elegant close up of high-quality fountain pen and stationery on a dark walnut desk with warm atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8TipiHOU3KtPvf1qYv7LShLkTQ8996V05EqJNdZYd_hXdnh3dgXgXK9EpEKW6ieb4aAMjeYHCrLFDLrhBL3V7vVx3zUowbWtjBOXUGuHphLEj8hHFmJ3FWq58SIaR1LBuZzz2NMWJ7mEIPz0V1Qud7Pr9EMQRrXYdoDfaFA9xzi9zHlttzsMmhhP9LmYtsol5MEhNhGya-ItLK_qZ-6Zd-n1TwuZb0CGRj7s5RIASot_I9sBNz71xQXj8cC9QIJjPUxudLSXu6A"/>
+</div>
+<div>
+<span class="font-label-sm text-outline mb-1 block">Governance</span>
+<h4 class="font-headline-md text-lg leading-tight group-hover:text-tertiary transition-colors">Institutional Policy Updates Regarding AI Integration in Research</h4>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<section class="py-stack-lg bg-surface">
+<div class="max-w-[1280px] mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<div class="lg:col-span-4 sticky top-32">
+<h2 class="font-headline-lg text-primary mb-6">Upcoming Events</h2>
+<p class="font-body-md text-secondary mb-8">Join our community of scholars for seminars, conferences, and public lectures designed to challenge and inspire.</p>
+<button class="flex items-center gap-3 font-label-sm text-primary group">
+                            Full Academic Calendar 
+                            <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform" data-icon="calendar_month">calendar_month</span>
+</button>
+</div>
+<div class="lg:col-span-8 space-y-4">
+<div class="group bg-white p-8 border border-outline-variant hover:border-primary-container transition-all flex flex-col md:flex-row gap-8 items-start">
+<div class="flex-shrink-0 text-center border-r border-outline-variant pr-8 w-full md:w-auto">
+<span class="block font-headline-lg text-tertiary">12</span>
+<span class="block font-label-sm uppercase tracking-widest text-outline">Nov</span>
+</div>
+<div class="flex-grow">
+<span class="inline-block py-0.5 px-2 bg-secondary-container/30 text-secondary-fixed-dim text-[10px] font-label-sm uppercase tracking-widest mb-4">Symposium</span>
+<h3 class="font-headline-md mb-2 group-hover:text-primary-container transition-colors">The Ethics of Genomic Intervention: A Global Perspective</h3>
+<div class="flex flex-wrap gap-6 text-sm text-secondary font-body-md">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span> 09:00 AM — 04:30 PM</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Great Hall, North Campus</span>
+</div>
+</div>
+<div class="self-center">
+<button class="p-3 border border-outline-variant group-hover:bg-primary-container group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="group bg-white p-8 border border-outline-variant hover:border-primary-container transition-all flex flex-col md:flex-row gap-8 items-start">
+<div class="flex-shrink-0 text-center border-r border-outline-variant pr-8 w-full md:w-auto">
+<span class="block font-headline-lg text-tertiary">18</span>
+<span class="block font-label-sm uppercase tracking-widest text-outline">Nov</span>
+</div>
+<div class="flex-grow">
+<span class="inline-block py-0.5 px-2 bg-secondary-container/30 text-secondary-fixed-dim text-[10px] font-label-sm uppercase tracking-widest mb-4">Lecture Series</span>
+<h3 class="font-headline-md mb-2 group-hover:text-primary-container transition-colors">Future Urbanisms: Decentralized Architecture in the 22nd Century</h3>
+<div class="flex flex-wrap gap-6 text-sm text-secondary font-body-md">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span> 06:30 PM — 08:00 PM</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Virtual Webinar</span>
+</div>
+</div>
+<div class="self-center">
+<button class="p-3 border border-outline-variant group-hover:bg-primary-container group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="group bg-white p-8 border border-outline-variant hover:border-primary-container transition-all flex flex-col md:flex-row gap-8 items-start opacity-70">
+<div class="flex-shrink-0 text-center border-r border-outline-variant pr-8 w-full md:w-auto">
+<span class="block font-headline-lg text-tertiary">02</span>
+<span class="block font-label-sm uppercase tracking-widest text-outline">Dec</span>
+</div>
+<div class="flex-grow">
+<span class="inline-block py-0.5 px-2 bg-secondary-container/30 text-secondary-fixed-dim text-[10px] font-label-sm uppercase tracking-widest mb-4">Workshop</span>
+<h3 class="font-headline-md mb-2 group-hover:text-primary-container transition-colors">Advanced Methodology in Qualitative Research</h3>
+<div class="flex flex-wrap gap-6 text-sm text-secondary font-body-md">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span> 10:00 AM — 02:00 PM</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Research Suite 402</span>
+</div>
+</div>
+<div class="self-center">
+<button class="p-3 border border-outline-variant group-hover:bg-primary-container group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-stack-lg bg-primary-container text-white overflow-hidden relative">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(114,92,0,0.15),transparent)]"></div>
+<div class="max-w-[1280px] mx-auto px-8 relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 text-center md:text-left">
+<div class="space-y-2">
+<div class="font-headline-display text-tertiary-fixed">150+</div>
+<div class="font-label-sm uppercase tracking-widest text-on-primary-container">Research Faculty</div>
+</div>
+<div class="space-y-2">
+<div class="font-headline-display text-tertiary-fixed">24k</div>
+<div class="font-label-sm uppercase tracking-widest text-on-primary-container">Global Alumni</div>
+</div>
+<div class="space-y-2">
+<div class="font-headline-display text-tertiary-fixed">12</div>
+<div class="font-label-sm uppercase tracking-widest text-on-primary-container">Specialized Centers</div>
+</div>
+<div class="space-y-2">
+<div class="font-headline-display text-tertiary-fixed">$420M</div>
+<div class="font-label-sm uppercase tracking-widest text-on-primary-container">Annual Funding</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="w-full border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950">
+<div class="max-w-[1280px] mx-auto px-8 py-16 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<a class="font-newsreader text-lg font-bold text-slate-900 dark:text-slate-50 uppercase tracking-widest mb-6 block" href="#">
+                    INSTITUTIONAL
+                </a>
+<p class="font-newsreader text-sm leading-relaxed text-slate-500 dark:text-slate-400 mb-6">
+                    A global leader in academic excellence and research innovation. Dedicated to pushing the boundaries of human knowledge.
+                </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-500 cursor-pointer hover:text-primary transition-colors" data-icon="public">public</span>
+<span class="material-symbols-outlined text-slate-500 cursor-pointer hover:text-primary transition-colors" data-icon="alternate_email">alternate_email</span>
+<span class="material-symbols-outlined text-slate-500 cursor-pointer hover:text-primary transition-colors" data-icon="rss_feed">rss_feed</span>
+</div>
+</div>
+<div>
+<h4 class="font-label-sm uppercase tracking-widest text-primary mb-6">Explore</h4>
+<ul class="space-y-4">
+<li><a class="font-newsreader text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300 transition-colors duration-150" href="#">Programs</a></li>
+<li><a class="font-newsreader text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300 transition-colors duration-150" href="#">News</a></li>
+<li><a class="font-newsreader text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300 transition-colors duration-150" href="#">Careers</a></li>
+<li><a class="font-newsreader text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300 transition-colors duration-150" href="#">Governance</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm uppercase tracking-widest text-primary mb-6">Resources</h4>
+<ul class="space-y-4">
+<li><a class="font-newsreader text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300 transition-colors duration-150" href="#">Accessibility</a></li>
+<li><a class="font-newsreader text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300 transition-colors duration-150" href="#">Terms of Service</a></li>
+<li><a class="font-newsreader text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-slate-300 transition-colors duration-150" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm uppercase tracking-widest text-primary mb-6">Contact</h4>
+<p class="font-newsreader text-sm leading-relaxed text-slate-500 dark:text-slate-400 mb-4">
+                    1200 Academic Plaza<br/>
+                    Research District, RD 50402<br/>
+                    info@institutional.edu
+                </p>
+<div class="pt-4">
+<button class="bg-primary text-white font-label-sm px-6 py-2 uppercase tracking-wider hover:opacity-90 transition-all w-full">
+                        Newsletter Sign-up
+                    </button>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto px-8 py-8 border-t border-slate-200 dark:border-slate-800">
+<p class="font-newsreader text-xs text-slate-500 dark:text-slate-400 text-center">
+                © 2024 Institutional Research Center. All rights reserved.
+            </p>
+</div>
+</footer>
+</body></html>
